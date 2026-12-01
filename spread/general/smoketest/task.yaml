@@ -2,7 +2,7 @@ summary: Smoke test basic ty CLI commands and help output.
 
 execute: |
   astral-ty.ty --version
-  astral-ty.ty --help >/dev/null
-  astral-ty.ty check --help >/dev/null
-  astral-ty.ty server --help >/dev/null
-  astral-ty.ty explain --help >/dev/null
+  astral-ty.ty --help
+  astral-ty.ty check --help
+  astral-ty.ty server --help
+  astral-ty.ty explain --help
